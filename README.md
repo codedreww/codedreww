@@ -15,8 +15,8 @@ const andrew = {
   pronouns: ["he", "him"],
   code: ["Python", "JavaScript", "TypeScript", "Java", "Go"],
   currently: [
-    "trying to solve LeetCode 150",
-    "building something mysterious—coming soon 👀",
+    "building Daybook",
+    "learning how to be an AI engineer",
   ],
 };
 ```
