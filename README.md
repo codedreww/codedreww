@@ -1,3 +1,5 @@
+<img src="assets/terminal-rain.gif" width="100%" alt="A dithered terminal window typing code while more code falls like rain behind it" />
+
 # Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Andrew Tan
 
 - 🛠️ I love building practical software and exploring new ideas
